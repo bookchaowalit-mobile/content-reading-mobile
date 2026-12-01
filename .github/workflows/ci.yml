@@ -27,4 +27,4 @@ jobs:
       build-command: mkdir -p dist && npm run bundle:android
 
   security:
-    uses: bookchaowalit/platform-ci-workflows/.github/workflows/security.yml@f105bb494f1be2137dfeb61fc46c651c2015c838 # fail-closed review candidate
+    uses: bookchaowalit/platform-ci-workflows/.github/workflows/security.yml@7c93c1862d909ccf0d9165712cf62c4c92ecfde1 # release download retry candidate

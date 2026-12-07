@@ -69,3 +69,14 @@ reason = "decode-uri-component quadratic DoS; fixed only in ESM-only 0.5.1, but 
 id = "GHSA-474x-hrwr-fgx4"
 ignoreUntil = 2027-01-22
 reason = "fast-xml-parser quadratic scan of unterminated stop-node tags; fixed only in 5.12; 4.x is required by @react-native-community/cli-platform-android/apple, which parse this repo's own native project XML at build time. Not in the app bundle. Reviewed 2026-11-27."
+
+# Reviewed 2026-12-07 (CI fix PR, approved by the owner): both are build/dev tooling only, fixed only in a new major.
+[[IgnoredVulns]]
+id = "GHSA-7cfw-w2rf-f3jc"
+ignoreUntil = 2027-01-22
+reason = "fast-xml-parser quadratic XMLValidator attribute scan; fixed only in 5.12.1; 4.x is required by @react-native-community/cli-platform-android/ios, which parse this repo's own native project XML at build time (none exist here). Not in the app bundle."
+
+[[IgnoredVulns]]
+id = "GHSA-c6wh-w8c3-cv3g"
+ignoreUntil = 2027-01-22
+reason = "glob absolute ignore pattern bypassed when root/cwd contains braces; fixed only in 14.0.6. glob 7 comes in via jest 29, eslint 8 (rimraf) and the RN 0.73 CLI, all dev/build tools run on this repo's own paths, which contain no braces. Not in the app bundle; goes away with the React Native upgrade in docs/UPGRADE-PLAN.md."

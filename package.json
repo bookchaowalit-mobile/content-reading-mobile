@@ -11,7 +11,10 @@
     "test": "jest",
     "bundle:android": "react-native bundle --platform android --dev false --entry-file index.js --bundle-output dist/index.android.bundle --assets-dest dist/assets",
     "validate": "npm run lint && npm run typecheck && npm test",
-    "postinstall": "node scripts/align-toolchain-exports.cjs"
+    "postinstall": "node scripts/align-toolchain-exports.cjs",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,mjs,cjs,mts,cts}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,mjs,cjs,mts,cts}\"",
+    "check": "npm run format:check && npm run lint && npm run typecheck && npm run test"
   },
   "dependencies": {
     "@react-native-async-storage/async-storage": "^1.21.0",

@@ -12,3 +12,8 @@ web-build/
 .env.local
 dist/
 coverage/
+
+# environment files
+.env
+.env.*
+!.env.example
